@@ -1,0 +1,24 @@
+# --- SÉCURITÉ ---
+.env
+*.env
+__pycache__/
+*.py[cod]
+
+# --- ENVIRONNEMENTS VIRTUELS ---
+venv/
+env/
+ENV/
+
+# --- BASE DE DONNÉES ---
+*.db
+*.sqlite3
+
+# --- FRONTEND ---
+node_modules/
+dist/
+.eslintcache
+
+# --- SYSTÈME ---
+.vscode/
+.idea/
+*.log
